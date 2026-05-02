@@ -1,0 +1,8 @@
+Step 1 => Drag Audio in Time Line (import Audio)
+Step 2 => Favirot => Normalize -0.1db
+Step 3 => Effect => Noise Reduction => Adaptive Noise Reduction
+Step 4 => Effect => Filter and EQ => Parametric Equlizer => Vocal Enhencer
+Step 5 => Effect => Aplitude and Compression => Hard Limter => Limt to -3db
+Step 6 => Effect => Noise Reduction => Adaptive Noise Reduction
+
+
